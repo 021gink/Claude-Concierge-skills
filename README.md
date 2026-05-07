@@ -1,5 +1,7 @@
 # Claude-Concierge-Skills
 
+![Project Logo](108c1a9d-c9ad-4eab-aded-66f897b01f2e.png)
+
 Claude Concierge Skills 是一个实用的 Claude AI 助手技能集合，专注于日常生活的各种任务自动化。
 
 ## 技能列表
